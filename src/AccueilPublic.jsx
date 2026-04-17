@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "./Style/AccueilPublic.css";
 
 export default function AccueilPublic() {
@@ -13,15 +14,15 @@ export default function AccueilPublic() {
                 </div>
 
                 <div className="buttons">
-                    <a href="/login" className="btn">Connexion</a>
+                    <Link to="/Login" className="btn">Connexion</Link>
                     <a href="/register" className="btn-outline">Registre</a>
                 </div>
             </header>
 
             {/* Hero Video */}
             <section className="hero">
-                <video className="video" autoPlay muted loop>
-                    <source src="/voo.mp4" type="video/mp4" />
+                <video className="video"   autoPlay muted loop>
+                    <source src="/vedio2.mp4" type="video/mp4" />
                 </video>
 
                 <div className="overlay">
@@ -34,10 +35,10 @@ export default function AccueilPublic() {
                 <h2><i>Bienvenue à Fès</i></h2>
                 <p><em>
 
-                    Fès est la plus ancienne et la plus grande ville médiévale encore habitée dans le monde, 
-                    un véritable joyau du patrimoine marocain. Elle séduit par ses ruelles labyrinthiques, 
+                    Fès est la plus ancienne et la plus grande ville médiévale encore habitée dans le monde
+                      . Elle séduit par ses ruelles labyrinthiques, 
                     ses médersas historiques et ses souks animés, où l'artisanat traditionnel prospère depuis des siècles.
-                     La ville abrite des monuments emblématiques tels que la médersa Bou Inania, la mosquée Al Quaraouiyine et la porte Bab Boujloud, qui reflètent l'architecture islamique et l'histoire riche de la région. La découverte de Fès comprend également un voyage dans le temps à travers ses quartiers anciens, où les artisans continuent de pratiquer des métiers traditionnels comme la poterie, la maroquinerie et la tannerie, offrant aux visiteurs un aperçu vivant de la culture médiévale marocaine.
+                  la mosquée Al Quaraouiyine et la porte Bab Boujloud, qui reflètent l'architecture islamique et l'histoire riche de la région.
                     Visiter Fès, c'est plonger dans une atmosphère authentique, entre traditions millénaires et vie quotidienne contemporaine, tout en explorant un héritage architectural unique qui fait la renommée de la ville au monde entier.
                 </em>
                 </p>
@@ -77,7 +78,7 @@ export default function AccueilPublic() {
                     </div>
 
                     <div className="ville-card">
-                        <img src="/assets/images/fes3.jpg" alt="" />
+                        <img src="/imgTanne.jpg" alt="" />
                         <h3>Tanneries</h3>
 
                         <div className="interaction">
@@ -91,7 +92,7 @@ export default function AccueilPublic() {
                     </div>
 
                     <div className="ville-card">
-                        <img src="/assets/images/fes4.jpg" alt="" />
+                        <img src="/imgQ.jpg" alt="" />
                         <h3>Al Quaraouiyine</h3>
 
                         <div className="interaction">
@@ -133,8 +134,8 @@ export default function AccueilPublic() {
                     </div>
 
                     <div className="ville-card">
-                        <img src="/" alt="" />
-                        <h3></h3>
+                        <img src="/imgborj.jpg" alt="" />
+                        <h3>Borj Nord</h3>
 
                         <div className="interaction">
                             <span className="like-btn">❤️</span>
@@ -147,8 +148,8 @@ export default function AccueilPublic() {
                     </div>
 
                     <div className="ville-card">
-                        <img src="/" alt="" />
-                        <h3></h3>
+                        <img src="/imgMellah.jpg" alt="" />
+                        <h3>Mellah de Fès</h3>
 
                         <div className="interaction">
                             <span className="like-btn">❤️</span>
@@ -166,7 +167,7 @@ export default function AccueilPublic() {
             </section>
 
             <section className="hero">
-                <video className="video" autoPlay muted loop>
+                <video className="video" controls poster="/cover.jpg"  autoPlay  loop>
                     <source src="/voo.mp4" type="video/mp4" />
                 </video>
 

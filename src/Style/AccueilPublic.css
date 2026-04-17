@@ -18,7 +18,7 @@ body {
   overflow-x: hidden;
 }
 
-/* HEADER (مايبقاش فوق الفيديو) */
+/* HEADER */
 .header {
   display: flex;
   justify-content: space-between;
@@ -96,20 +96,39 @@ body {
         transform: translateY(-2px);
     }
 
-/* HERO (الفيديو يجي من بعد header) */
+/*HERO (الفيديو يجي من بعد header) */
 .hero {
   position: relative;
   height: 90vh;
   margin-top: 10px;
-  /* مسافة صغيرة */
+  
 }
-
+.video {
+  width: 95%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+/*
 .video {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
+.hero {
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+  background: black;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+*/
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   margin: 0;
